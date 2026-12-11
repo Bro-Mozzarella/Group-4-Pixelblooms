@@ -6,9 +6,18 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <audio id="levysound" src="exe-scream.mp3" autoplay></audio>
   <div class="container">
   <img src="jkd4v4miou6i1.jpeg" alt="Levy">
   <p class="speechtext">Hello dear viewer you missed your daily chess game review at the CHESS.COM</p>
   <a href="index.html" class="backbtn">Click this to go back</a>
 </div>
+   <script>
+    const sound = document.getElementById("levysound");
+    sound.play().catch(() => {
+      document.body.addEventListener("click", () => {
+        sound.play();
+      }, { once: true });
+    });
+  </script>
 </body>
