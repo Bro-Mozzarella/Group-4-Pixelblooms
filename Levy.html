@@ -12,12 +12,14 @@
   <p class="speechtext">Hello dear viewer you missed your daily chess game review at the CHESS.COM</p>
   <a href="index.html" class="backbtn">Click this to go back</a>
 </div>
-   <script>
-    const sound = document.getElementById("levysound");
-    sound.play().catch(() => {
-      document.body.addEventListener("click", () => {
-        sound.play();
-      }, { once: true });
-    });
+  <script>
+  const sound = document.getElementById("levysound");
+  sound.volume = 0.2; // Sets volume to 20%
+
+  sound.play().catch(() => {
+    document.body.addEventListener("click", () => {
+      sound.play();
+    }, { once: true });
+  });
   </script>
 </body>
